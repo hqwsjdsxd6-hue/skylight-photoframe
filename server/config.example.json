@@ -1,0 +1,6 @@
+{
+  "albumUrl": "PASTE-YOUR-PUBLIC-WEBSITE-LINK-HERE",
+  "screen": "1280x800",
+  "syncMinutes": 15,
+  "port": 8090
+}

@@ -1,0 +1,11 @@
+# never commit these
+app/sdk/
+app/build/
+server/data/
+server/cache/
+server/config.json
+*.keystore
+*.jks
+keystore.pass
+*.apk
+.env
